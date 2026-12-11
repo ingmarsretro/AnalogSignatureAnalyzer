@@ -12,24 +12,7 @@ Two shells for PCB **ASA_board_rev1.1** (outline ≈ 99.1 × 140.9 mm, 5 mm corn
 | `tasten.stl` | Four caps for the THT tactile switches |
 | `drehknopf.stl` | Range-switch knob, 3.3 mm bore |
 | `oberschale.3mf` | Ready 3MF object when available |
-| `asa_enclosure.py` | Generator script (Python / manifold3d) |
 
-Regenerate: `python asa_enclosure.py`
-
-## Orientation
-
-Top view, component side, display up:
-
-```
-        Vref              Vdut
-   +-------------------------------+
-   |         Display window        |
-   |  ASA Analog Signature Analyzer|
-   |         ingmarsretro          |
-   |        100R 1k 10k 100k open  |
-   |  F-  F+  range  hold   (knob)|
-   +-------------------------------+
-```
 
 ## Features
 
