@@ -14,23 +14,6 @@ Zwei Schalen für die Platine **ASA_board_rev1.1** (Umriss ca. 99,1 × 140,9 mm,
 | `oberschale.3mf` | Fertiges Bambu-/3MF-Objekt (falls vorhanden) |
 
 
-Neu erzeugen: `python asa_enclosure.py`
-
-## Orientierung
-
-Draufsicht Bestückungsseite, Display oben:
-
-```
-        Vref              Vdut
-   +-------------------------------+
-   |         Displayfenster        |
-   |  ASA Analog Signature Analyzer|
-   |         ingmarsretro          |
-   |        100R 1k 10k 100k open  |
-   |  F-  F+  range  hold   (Dreh) |
-   +-------------------------------+
-```
-
 ## Merkmale
 
 - **Display:** Öffnung 65 × 47,5 mm, Fassung 70 × 50 mm; Display auf J2/J3 erhöht.
