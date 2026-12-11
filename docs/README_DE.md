@@ -54,4 +54,4 @@ Nur **spannungslose** Bauteile prüfen. Elkos vorher entladen. Keine Netzspannun
 | --- | --- |
 | Platine | rev 1.1 (2026/10) |
 | Firmware | V1.1 (2026/12) |
-| Gehäuse | aktuelle STL-Ausgabe aus `asa_enclosure.py` |
+| Gehäuse | aktuelles STLfile` |
