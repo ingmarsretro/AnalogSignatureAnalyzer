@@ -54,4 +54,4 @@ Test **unpowered** parts only. Discharge capacitors first. Never connect live / 
 | --- | --- |
 | PCB | rev 1.1 (2026/10) |
 | Firmware | V1.1 (2026/12) |
-| Enclosure | current STL set from `asa_enclosure.py` |
+| Enclosure | current STL file |
