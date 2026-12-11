@@ -12,7 +12,7 @@ Zwei Schalen für die Platine **ASA_board_rev1.1** (Umriss ca. 99,1 × 140,9 mm,
 | `tasten.stl` | Vier Kappen für die THT-Taster |
 | `drehknopf.stl` | Knopf für Bereichsschalter, Bohrung 3,3 mm |
 | `oberschale.3mf` | Fertiges Bambu-/3MF-Objekt (falls vorhanden) |
-| `asa_enclosure.py` | Generatorskript (Python / manifold3d) |
+
 
 Neu erzeugen: `python asa_enclosure.py`
 
